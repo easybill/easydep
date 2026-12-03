@@ -7,6 +7,12 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "Europe/Berlin"
+    cooldown:
+      default-days: 1
+    groups:
+      github-actions:
+        patterns:
+          - "*"
   - package-ecosystem: cargo
     directory: /
     schedule:
